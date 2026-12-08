@@ -1,0 +1,6 @@
+{
+  "name": "ELYSIA – The Little World",
+  "description": "A cozy stylized 3D fantasy hybrid idle RPG set on the magical island of Elysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
